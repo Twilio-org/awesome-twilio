@@ -30,6 +30,7 @@ Curated repository of useful and generally awesome Twilio-related tools and tech
 
 * [Twilio DevEd sample apps](https://github.com/TwilioDevEd): Hundreds of sample apps in multiple languages and frameworks, showing many Twilio use cases
 * [Twilio contact center](https://github.com/nash-md/twilio-contact-center): A starter call center app built using multiple Twilio APIs and channels, including TaskRouter.
+* [LangGraph Voice Agent](https://github.com/Rajathbharadwaj/voice-agent): Voice AI SDR Agent for automated sales calls built with LangGraph, Twilio Voice API, and OpenAI. Includes call routing, objection handling, and appointment scheduling.
 
 ## Dev Shops To Build a Twilio Thing
 
