@@ -26,6 +26,10 @@ Curated repository of useful and generally awesome Twilio-related tools and tech
 * [RapidPro](https://community.rapidpro.io/): Open source SMS app builder, with some inbox features.
 * [TextIt](https://textit.in/): Hosted RapidPro
 
+## AI Voice Agents and Virtual Receptionists
+
+* [Workforce Wave](https://www.workforcewave.com/): Enterprise AI voice agent / virtual receptionist platform built on Twilio for inbound call handling, appointment booking, lead capture, and after-hours answering across verticals like dental, legal, medical, home services, and automotive.
+
 ## Sample Apps and Starter Code
 
 * [Twilio DevEd sample apps](https://github.com/TwilioDevEd): Hundreds of sample apps in multiple languages and frameworks, showing many Twilio use cases
